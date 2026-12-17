@@ -2,38 +2,27 @@
 
 # Trilhas de Formação EU+
 
-Formação prática para empreender, desenvolver negócios, atuar em gestão e avançar em diferentes dimensões da vida e do trabalho. As trilhas fazem parte do Ecossistema EU+ e mantêm páginas e percursos próprios.
+Este repositório é o portal institucional do projeto Trilhas de Formação EU+, parte do Ecossistema EU+. A página apresenta o conceito da formação, o público e os objetivos de cada frente, como elas podem se complementar e os links para os percursos públicos.
 
-## Acesse as frentes
+## Portal
 
-### No catálogo público
+Acesse: **[Trilhas de Formação EU+](https://eumaisempresa.github.io/trilhas-formacao-eu-mais/)**
 
-Estas três frentes aparecem atualmente como publicadas na [página principal das Trilhas EU+](https://trilhas.eumaisempresa.com.br/):
+A página foi criada em `index.html` e é publicada pelo GitHub Pages deste repositório.
 
-- [**EU+ Empreender**](https://trilhas.eumaisempresa.com.br/empreender/) — para estruturar ou desenvolver uma iniciativa empreendedora.
-- [**EU+ Negócio**](https://trilhas.eumaisempresa.com.br/negocio/) — conteúdos de gestão e melhoria para negócios em operação.
-- [**EU+ Gestor**](https://trilhas.eumaisempresa.com.br/gestor/) — aprendizagem para quem atua com gestão.
+## As seis frentes
 
-### Páginas disponíveis fora do catálogo principal
+- [EU+ Empreender](https://trilhas.eumaisempresa.com.br/empreender/)
+- [EU+ Negócio](https://trilhas.eumaisempresa.com.br/negocio/)
+- [EU+ Gestor](https://trilhas.eumaisempresa.com.br/gestor/)
+- [EU+ Vida](https://trilhas.eumaisempresa.com.br/vida/)
+- [EU+ Missão](https://trilhas.eumaisempresa.com.br/missao/)
+- [EU+ Executivo — Curso de Liderança](https://formacaoexecutiva.eumaisempresa.com.br/cursos/lideranca/index.html)
 
-As páginas abaixo têm endereço público, mas ainda não aparecem na lista de trilhas publicadas da página principal. A existência de uma página não significa que todos os cursos ou materiais previstos estejam concluídos:
+## Conteúdo e status
 
-- [**EU+ Vida**](https://trilhas.eumaisempresa.com.br/vida/)
-- [**EU+ Missão**](https://trilhas.eumaisempresa.com.br/missao/)
-
-### EU+ Executivo
-
-- [**Curso Executivo de Liderança — versão pública atual**](https://formacaoexecutiva.eumaisempresa.com.br/cursos/lideranca/index.html)
-- **Status:** a página atual apresenta um curso com 8 módulos e estimativa de 19 horas. Uma nova versão da frente Executivo segue em prévia; este link não representa a conclusão do percurso ampliado.
-
-## Status e atualização
-
-Os estados acima descrevem o que o catálogo e as páginas públicas apresentam: páginas e cursos publicados não devem ser interpretados como confirmação de que todos os cursos planejados para cada frente estão concluídos. Consulte sempre a página da respectiva frente para informações atuais de acesso e conteúdo.
+As seis frentes pertencem ao mesmo projeto de formação e podem ser escolhidas ou combinadas conforme os objetivos de desenvolvimento de cada pessoa. A existência de uma página ou de um curso público não significa que todos os conteúdos planejados estejam concluídos. A página atual de liderança do EU+ Executivo apresenta um curso com 8 módulos e estimativa de 19 horas; a nova versão da frente segue em prévia. Consulte cada destino para o conteúdo e o acesso disponíveis.
 
 ## Privacidade
 
-A [Política de Privacidade e LGPD do AILs](https://ails.eumaisempresa.com.br/privacidade/) é a fonte única para as informações de privacidade das Trilhas EU+. Este repositório aponta para essa política, sem duplicá-la.
-
----
-
-Identidade visual: azul-noite e dourado. Este repositório é institucional e informativo; não hospeda nem substitui as trilhas.
+A [Política de Privacidade e LGPD do AILs](https://ails.eumaisempresa.com.br/privacidade/) é a fonte única para informações de privacidade das Trilhas EU+; este repositório aponta para ela, sem duplicá-la.
