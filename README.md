@@ -6,7 +6,7 @@ Este repositório é o portal institucional do projeto Trilhas de Formação EU+
 
 ## Portal
 
-Acesse: **[Trilhas de Formação EU+](https://eumaisempresa.github.io/trilhas-formacao-eu-mais/)**
+Acesse: **[Trilhas de Formação EU+](https://trilhas.eumaisempresa.com.br/trilhas-formacao-eu-mais/)**
 
 A página foi criada em `index.html` e é publicada pelo GitHub Pages deste repositório.
 
